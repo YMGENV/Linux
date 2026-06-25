@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Codespace Server</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 48px;
+      max-width: 480px;
+      text-align: center;
+    }
+    .dot {
+      width: 12px; height: 12px;
+      background: #3fb950;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 12px; }
+    p { color: #8b949e; line-height: 1.6; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: #1f6feb33;
+      border: 1px solid #1f6feb;
+      color: #58a6ff;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1><span class="dot"></span>Server is running</h1>
+    <p>Your GitHub Codespace is live. The visual desktop is available on port 6080 via your browser.</p>
+    <span class="badge">&#x1F5A5; noVNC → port 6080</span>
+  </div>
+</body>
+</html>

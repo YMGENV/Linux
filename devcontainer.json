@@ -1,0 +1,22 @@
+{
+  "name": "Desktop Codespace",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "password",
+      "webPort": "6080",
+      "vncPort": "5901"
+    }
+  },
+  "forwardPorts": [6080, 5901],
+  "portsAttributes": {
+    "6080": {
+      "label": "Desktop GUI (noVNC)",
+      "onAutoForward": "openPreview"
+    },
+    "5901": {
+      "label": "VNC Port"
+    }
+  },
+  "postCreateCommand": "echo 'Codespace ready! Open port 6080 to access the desktop.'"
+}
